@@ -1,34 +1,48 @@
 # Universal properties
 
 ## "type"*
-Type of the input. Text, textarea, image etc.
+Type of the input. Listed below.
 
 ## "name"*
 Name of the input. Input appears on the panel template as a variable with this name. Must be all lowercase and can contain only alphanumerics and underscores (numbers can't be the first letter of the name).
+
+Good: "text", "heading", "image", "testing_text", "a123". Bad: "testing text", "Text", "123"
 
 ## "label"*
 Text to display next to the input in the CMS.
 
 ## "help"
-Help text to display in CMS. [ and ] for bold, { and } for italic and | for linebreaks.
+Help text to display in CMS.
+
+[ and ] for bold, { and } for italic and | for linebreaks.
 
 
 # CMS input types and their specific properties:
 
 ## text
 "default" - default value
+
 "search" - search weight 0-3
 
 ## textarea
 "default" - default value
+
 "lines"* - textarea height in cms line-heights
+
 "width" - value "wide" creates double column wide input
+
 "html" - changes input to html editor, contains string of capital letters which features in wysiwyg editor are available:
+
 H - header
+
 L - list
+
 A - link
+
 B - bold
+
 P - converts linebreaks to p-tags, default they are converted to br-tags
+
 "search" - search weight 0-3
 
 ## image
