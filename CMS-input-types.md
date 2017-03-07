@@ -13,16 +13,31 @@ Text to display next to the input in the CMS.
 Help text to display in CMS. [ and ] for bold, { and } for italic and | for linebreaks.
 
 
-Input types and their properties:
+Input types and their specific properties:
 
-"text"
-
+text
+"default" - default value
 
 textarea
+"default" - default value
+"lines" - mandatory - textarea height in cms line-heights
+"width" - value "wide" creates double column wide input
+"html" - changes input to html editor, contains string of capital letters which features in wysiwyg editor are available:
+H - header
+L - list
+A - link
+B - bold
+P - converts linebreaks to <p></p> tags, default is <br>
 
 image
+"category" - image library category for image, suggested ones are: "content", "icon", "diagram", "logo"
+
+select
+"values" - list of values
+"default" - selected value, must be present in values
 
 link
+
 
 file
 
