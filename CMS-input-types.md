@@ -27,7 +27,7 @@ H - header
 L - list
 A - link
 B - bold
-P - converts linebreaks to <p></p> tags, default is <br>
+P - converts linebreaks to p-tags, default they are converted to br-tags
 
 image
 "category" - image library category for image, suggested ones are: "content", "icon", "diagram", "logo"
