@@ -66,7 +66,7 @@ page - user can select from defined pages
 
 lists - user can select from all lists with "link_target" enabled and items in them
 
-<list_name> - for example "article" - allows select from article pages
+[list_name] - for example "article" - allows select from article pages
 
 defaults to "none,manual,page,lists"
 
@@ -81,7 +81,7 @@ defaults to "none,manual,page,lists"
 
 "label_field" - what field name to show in select, default is heading
 
-"name"* - has to be "<target_panel>_id"
+"name"* - has to be "[target_panel]_id"
 
 ## repeater
 "fields"* - array of input definitions
