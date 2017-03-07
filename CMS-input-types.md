@@ -1,25 +1,25 @@
-All cms input types have following properties:
+## Universal properties:
 
-"type" - mandatory
+# "type" - mandatory
 Type of the input. Text, textarea, image etc.
 
-"name" - mandatory
+# "name" - mandatory
 Name of the input. Input appears on the panel template as a variable with this name. Must be all lowercase and can contain only alphanumerics and underscores (numbers can't be the first letter of the name).
 
-"label" - mandatory
+# "label" - mandatory
 Text to display next to the input in the CMS.
 
-"help"
+# "help"
 Help text to display in CMS. [ and ] for bold, { and } for italic and | for linebreaks.
 
 
-Input types and their specific properties:
+## CMS input types and their specific properties:
 
-text
+# text
 "default" - default value
 "search" - search weight 0-3
 
-textarea
+# textarea
 "default" - default value
 "lines" - mandatory - textarea height in cms line-heights
 "width" - value "wide" creates double column wide input
@@ -31,14 +31,14 @@ B - bold
 P - converts linebreaks to p-tags, default they are converted to br-tags
 "search" - search weight 0-3
 
-image
+# image
 "category" - image library category for image, suggested ones are: "content", "icon", "diagram", "logo"
 
-select
+# select
 "values" - list of values
 "default" - selected value, must be present in values
 
-link
+# link
 "targets" - comma separated list of what kind of targets are available:
 none - user can leave link empty
 manual - user can enter link manually
@@ -47,24 +47,24 @@ lists - user can select from all lists with "link_target" enabled and items in t
 <list_name> - for example "article" - allows select from article pages
 when left undefined, defaults to "none,manual,page,lists"
 
-file
+# file
 "accept" - comma separated list of extensions what can uploaded, eg ".mp4"
 
-panels
+# panels
 "panels" - comma separated list of panels accepted, these panels must be defined in config.json too
 
-fk
+# fk
 "target" - has to be "block"
 "label_field" - what field name to show in select, default is heading
 "name" - has to be "<target_panel>_id"
 
-repeater
+# repeater
 "fields" - array of input definitions
 
-repeater_select
+# repeater_select
 "target" - repeater name targeted
 "field" - field of which value to use
 "add_empty" - 1 when the select can be left empty
 
-Default value can be defined as:
+# Default value can be defined as:
 "date:Y/m/d" - for automatic date
