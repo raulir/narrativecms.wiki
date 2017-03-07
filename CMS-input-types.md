@@ -6,7 +6,9 @@ Type of the input. Listed below.
 ## "name"*
 Name of the input. Input appears on the panel template as a variable with this name. Must be all lowercase and can contain only alphanumerics and underscores (numbers can't be the first letter of the name).
 
-Good: "text", "heading", "image", "testing_text", "a123". Bad: "testing text", "Text", "123"
+Good: "text", "heading", "image", "testing_text", "a123"
+
+Bad: "testing text", "Text", "123"
 
 ## "label"*
 Text to display next to the input in the CMS.
@@ -50,15 +52,22 @@ P - converts linebreaks to p-tags, default they are converted to br-tags
 
 ## select
 "values"* - list of values
+
 "default" - selected value, must be present in values
 
 ## link
 "targets" - comma separated list of what kind of targets are available:
+
 none - user can leave link empty
+
 manual - user can enter link manually
+
 page - user can select from defined pages
+
 lists - user can select from all lists with "link_target" enabled and items in them
+
 <list_name> - for example "article" - allows select from article pages
+
 defaults to "none,manual,page,lists"
 
 ## file
@@ -69,7 +78,9 @@ defaults to "none,manual,page,lists"
 
 ## fk
 "target"* - has to be "block"
+
 "label_field" - what field name to show in select, default is heading
+
 "name"* - has to be "<target_panel>_id"
 
 ## repeater
@@ -77,7 +88,9 @@ defaults to "none,manual,page,lists"
 
 ## repeater_select
 "target"* - repeater name targeted
+
 "field"* - field of which value to use
+
 "add_empty" - 1 when the select can be left empty
 
 # Default value can be defined as:
