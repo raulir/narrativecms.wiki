@@ -1,6 +1,6 @@
 Limiting CMS access can be useful for giving limited rights to content managers. For example people who write articles, could only have access to special "article" list pages.
 
-CMS users and their access rights can be managed through "CMS" -> "Users".
+CMS admin users and their access rights can be managed through "CMS" -> "Users".
 
 There should be always a superuser defined in config file.
 
