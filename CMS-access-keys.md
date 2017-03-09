@@ -2,20 +2,20 @@ CMS side users and their access rights can be managed through "CMS" -> "Users"
 
 In module config.json define object "access"
 
-`"access":[`
-    `{`
-        `"access":"mymodule_*",`
-	`"name":"Mymodule ALL"`
-    `},`
-    `{`
-	`"access":"mymodule_featurea",`
-	`"name":"Mymodule Feature A"`
-    `},`
-    `{`
-	`"access":"mymodule_featureb",`
-	`"name":"Mymodule Feature B"`
-    `}`
-`]`
+`"access":[
+    {
+        "access":"mymodule_*",
+	"name":"Mymodule ALL"
+    ```},```
+    ```{```
+	```"access":"mymodule_featurea",```
+	```"name":"Mymodule Feature A"```
+    ```},```
+    ```{```
+	```"access":"mymodule_featureb",```
+	```"name":"Mymodule Feature B"```
+    ```}```
+```]```
 
 In each item:
 
