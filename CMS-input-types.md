@@ -73,7 +73,7 @@ defaults to "none,manual,page,lists"
 ## file
 "accept" - comma separated list of extensions what can uploaded, eg ".mp4"
 
-## panels
+## cms_page_panels
 "panels"* - comma separated list of panels accepted, these panels must be defined in config.json too
 
 ## fk
