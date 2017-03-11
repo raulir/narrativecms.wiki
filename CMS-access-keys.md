@@ -4,7 +4,7 @@ CMS admin users and their access rights can be managed through "CMS" -> "Users".
 
 There should be always a superuser defined in config file.
 
-In module config.json define object "access"
+In module config.json define array "access"
 `````````
 "access":[
     {
