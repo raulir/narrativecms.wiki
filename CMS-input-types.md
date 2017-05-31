@@ -43,6 +43,10 @@ A - link
 
 B - bold
 
+I - italic
+
+Q - quote
+
 P - converts linebreaks to p-tags, default they are converted to br-tags
 
 "search" - search weight 0-3
