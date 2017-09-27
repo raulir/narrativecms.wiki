@@ -26,6 +26,8 @@ Help text to display in CMS.
 
 "search" - search weight 0-3
 
+"mandatory" - "1", when field must have non-empty value
+
 ## textarea
 "default" - default value
 
@@ -51,13 +53,19 @@ P - converts linebreaks to p-tags, default they are converted to br-tags
 
 "search" - search weight 0-3
 
+"mandatory" - "1", when field must have non-empty value
+
 ## image
 "category" - image library category for image, suggested ones are: "content", "icon", "diagram", "logo"
+
+"mandatory" - "1", when field must have non-empty value
 
 ## select
 "values"* - list of values
 
 "default" - selected value, must be present in values
+
+"mandatory" - "1", when field must have non-empty value
 
 ## link
 "targets" - comma separated list of what kind of targets are available:
@@ -77,6 +85,8 @@ defaults to "none,manual,page,lists"
 ## file
 "accept" - comma separated list of extensions what can uploaded, eg ".mp4"
 
+"mandatory" - "1", when field must have non-empty value
+
 ## cms_page_panels
 "panels"* - comma separated list of panels accepted, these panels must be defined in config.json too
 
@@ -87,6 +97,8 @@ defaults to "none,manual,page,lists"
 
 "name"* - has to be "[target_panel]_id"
 
+"mandatory" - "1", when field must have non-empty value
+
 ## repeater
 "fields"* - array of input definitions
 
@@ -96,6 +108,8 @@ defaults to "none,manual,page,lists"
 "field"* - field of which value to use
 
 "add_empty" - 1 when the select can be left empty
+
+"mandatory" - "1", when field must have non-empty value
 
 # Default value can be defined as:
 "date:Y/m/d" - for automatic date
