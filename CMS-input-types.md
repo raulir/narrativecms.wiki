@@ -111,5 +111,8 @@ defaults to "none,manual,page,lists"
 
 "mandatory" - "1", when field must have non-empty value
 
+## subtitle
+Doesn't need "name" property
+
 # Default value can be defined as:
 "date:Y/m/d" - for automatic date
