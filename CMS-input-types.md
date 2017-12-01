@@ -105,7 +105,7 @@ defaults to "none,manual,page,lists"
 ## repeater_select
 "target"* - repeater name targeted
 
-"field"* - field of which value to use
+"field"* - field of which value to use (type of text or textarea)
 
 "add_empty" - 1 when the select can be left empty
 
