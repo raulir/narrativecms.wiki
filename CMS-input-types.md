@@ -114,5 +114,12 @@ defaults to "none,manual,page,lists"
 ## subtitle
 Doesn't need "name" property
 
+## groups
+Can only be used as repeater child input. Creates tabs, which can show/hide other inputs inside the same block.
+
+Has similar properties to select.
+
+Other fields in the repeater can have "groups" property with array of values, when to show the field.
+
 # Default value can be defined as:
 "date:Y/m/d" - for automatic date
