@@ -1,4 +1,4 @@
-To add new custom input type to CMS
+It is possible to use panels to define new input types for CMS:
 
 For example, we want to add special "Square text" input to our "stuff" module "text" panel:
 
@@ -26,7 +26,9 @@ Create input panel template:
 <div class="square_text_container">
     <div class="square_text_content">
         <div class="square_text_label"><?= $label ?></div>
-        <div class="square_text_input"><textarea name="<?= $name ?>"><?= $value ?></textarea></div>
+        <div class="square_text_input">
+            <textarea name="<?= $name ?>"><?= $value ?></textarea>
+        </div>
     </div>
 </div>
 `````````
