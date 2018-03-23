@@ -4,7 +4,7 @@ For example, we want to add special "Square text" input to our "stuff" module "t
 
 In your panel json define new input:
 
-/modules/stuff/panels/text.json
+`````````/modules/stuff/panels/text.json`````````
 `````````
 {
     "version":"2",
@@ -21,7 +21,7 @@ In your panel json define new input:
 
 Create input panel template:
 
-/modules/stuff/templates/square_text.tpl.php
+`````````/modules/stuff/templates/square_text.tpl.php`````````
 `````````
 <div class="square_text_container">
     <div class="square_text_content">
@@ -34,5 +34,7 @@ Create input panel template:
 `````````
 
 Use css file to style and js file to add functionality.
-/modules/stuff/css/square_text.scss
-/modules/stuff/js/square_text.js
+
+`````````/modules/stuff/css/square_text.scss`````````
+
+`````````/modules/stuff/js/square_text.js`````````
