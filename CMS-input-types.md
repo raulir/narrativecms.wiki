@@ -51,6 +51,8 @@ Q - quote
 
 P - converts linebreaks to p-tags, default they are converted to br-tags
 
+(M - media - reserved for image upload button)
+
 "search" - search weight 0-3
 
 "mandatory" - "1", when field must have non-empty value
