@@ -93,13 +93,14 @@ defaults to "none,manual,page,lists"
 "panels"* - comma separated list of panels accepted, these panels must be defined in config.json too
 
 ## fk
-"target"* - has to be "block"
 
-"label_field" - what field name to show in select, default is heading
-
-"name"* - has to be "[target_panel]_id"
+"list" - list from where to take (eg "mymodule/mylist")
 
 "mandatory" - "1", when field must have non-empty value
+
+Alternate to "list", deprecated:
+
+"target"* - has to be "block", "name"* - has to be "[target_panel]_id", "label_field" - what field name to show in select, default is heading
 
 ## repeater
 "fields"* - array of input definitions
