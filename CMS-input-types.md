@@ -51,11 +51,28 @@ Q - quote
 
 P - converts linebreaks to p-tags, default they are converted to br-tags
 
-(M - media - reserved for image upload button)
+M - media - image upload button
 
 "search" - search weight 0-3
 
 "mandatory" - "1", when field must have non-empty value
+
+"styles" - if M html option is selected, it is possible to add img styling css options:
+
+`"styles":[
+    {
+        "name": "Left",
+        "style": {
+            "float": "left"
+        }
+    },
+    {
+        "name": "Right",
+        "style": {
+            "float": "right"
+        }
+    }
+]`
 
 ## image
 "category" - image library category for image, suggested ones are: "content", "icon", "diagram", "logo"
