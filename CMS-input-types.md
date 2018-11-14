@@ -74,6 +74,11 @@ M - media - image upload button
     }
 ]`
 
+## date
+"default" - default value
+
+"mandatory" - "1", when field must have non-empty value
+
 ## image
 "category" - image library category for image, suggested ones are: "content", "icon", "diagram", "logo"
 
