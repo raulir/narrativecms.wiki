@@ -91,6 +91,8 @@ M - media - image upload button
 
 "mandatory" - "1", when field must have non-empty value
 
+"add_empty" - "1", when empty string value to be added as first item
+
 ## link
 "targets" - comma separated list of what kind of targets are available:
 
@@ -120,6 +122,8 @@ defaults to "none,manual,page,lists"
 
 "mandatory" - "1", when field must have non-empty value
 
+"add_empty" - "1", when empty string value to be added as first item
+
 Alternate to "list", deprecated:
 
 "target"* - has to be "block", "name"* - has to be "[target_panel]_id", "label_field" - what field name to show in select, default is heading
@@ -132,7 +136,7 @@ Alternate to "list", deprecated:
 
 "field"* - field of which value to use (type of text or textarea)
 
-"add_empty" - 1 when the select can be left empty
+"add_empty" - "1", when empty string value to be added as first item
 
 "mandatory" - "1", when field must have non-empty value
 
