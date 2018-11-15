@@ -75,9 +75,11 @@ M - media - image upload button
 ]`
 
 ## date
-"default" - default value
+"default" - default value, value "today" is today's date
 
 "mandatory" - "1", when field must have non-empty value
+
+returns string "YYYY-MM-DD"
 
 ## image
 "category" - image library category for image, suggested ones are: "content", "icon", "diagram", "logo"
