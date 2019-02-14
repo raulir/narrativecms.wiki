@@ -95,6 +95,9 @@ returns string "YYYY-MM-DD"
 
 "add_empty" - "1", when empty string value to be added as first item
 
+## multi
+"values"* - list of values
+
 ## link
 "targets" - comma separated list of what kind of targets are available:
 
