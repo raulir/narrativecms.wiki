@@ -86,6 +86,8 @@ returns string "YYYY-MM-DD"
 
 "mandatory" - "1", when field must have non-empty value
 
+"meta" - "image", this image will be added to page meta (aka SEO, og, social) images
+
 ## select
 "values"* - list of values
 
