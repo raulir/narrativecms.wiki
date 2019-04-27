@@ -88,6 +88,8 @@ returns string "YYYY-MM-DD"
 
 "meta" - "image", this image will be added to page meta (aka SEO, og, social) images
 
+"size" - "small", creates smaller input without static image preview
+
 ## select
 "values"* - list of values
 
