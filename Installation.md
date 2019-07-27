@@ -10,7 +10,9 @@
 For example XAMPP - https://www.apachefriends.org/
 
 2. Clone, copy or download whole project to your website subfolder or root folder.
+
 Under Windows and XAMPP go to c://xampp/htdocs and create a new folder there (eg myproject).
+
 Then extract the zip file from GitHub into there, so that CMS index.php file with others is directly in this folder.
 For example c://xampp/htdocs/myproject/index.php
 
@@ -25,23 +27,30 @@ For example http://localhost/myproject/admin/
 For example c://xampp/htdocs/myproject/modules/myproject/
 
 - Create a new template file in your module
+
 For example c://xampp/htdocs/myproject/modules/myproject/templates/myfirst.tpl.php
+
 Contents: "Hello World!"
 
 - Add your new panel to module visible panels
+
 Create file c://xampp/htdocs/myproject/modules/myproject/config.json
+
 Contents:
-{
-	"panels":[
-		{
-			"id":"myfirst",
-			"name":"My first panel"
-		}
-	]
-}
+
+    {
+      "panels":[
+        {
+           "id":"myfirst",
+           "name":"My first panel"
+        }
+      ]
+    }
 
 - In CMS open CMS -> Settings -> Modules
+
 Select "myproject" from dropdown and click "Add"
+
 Click "Save" in upper right corner of the page.
 
 - Again in CMS open Pages -> Homepage -> Edit -> "Add page panel"
