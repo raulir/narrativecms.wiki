@@ -6,9 +6,52 @@
 
 ### Using install script:
 
-1. Copy or download install.php (in _install/install.php) to your website root folder.
-2. Follow the wizard
+1. Have a LAMP web server installed
+For example XAMPP - https://www.apachefriends.org/
+
+2. Clone, copy or download whole project to your website subfolder or root folder.
+Under Windows and XAMPP go to c://xampp/htdocs and create a new folder there (eg myproject).
+Then extract the zip file from GitHub into there, so that CMS index.php file with others is directly in this folder.
+For example c://xampp/htdocs/myproject/index.php
+
+2. Point your web browser to the localhost and follow the wizard
+For example http://localhost/myproject/
+
 3. Got to your website folder /admin in your browser to log in to CMS.
+There is currently no other modules installed by default.
+For example http://localhost/myproject/admin/
+
+4. Create new module folder in CMS /modules folder.
+For example c://xampp/htdocs/myproject/modules/myproject/
+
+- Create a new template file in your module
+For example c://xampp/htdocs/myproject/modules/myproject/templates/myfirst.tpl.php
+Contents: "Hello World!"
+
+- Add your new panel to module visible panels
+Create file c://xampp/htdocs/myproject/modules/myproject/config.json
+Contents:
+{
+	"panels":[
+		{
+			"id":"myfirst",
+			"name":"My first panel"
+		}
+	]
+}
+
+- In CMS open CMS -> Settings -> Modules
+Select "myproject" from dropdown and click "Add"
+Click "Save" in upper right corner of the page.
+
+- Again in CMS open Pages -> Homepage -> Edit -> "Add page panel"
+
+- Select your new panel in "Panel type" dropdown and click "Save"
+
+- Click "Show" to enable the panel in front end (answer "Yes" that you are sure)
+
+- Now, when you open http://localhost/myproject/ , contents of your page template are there!
+
 
 ### Setup considerations:
 
