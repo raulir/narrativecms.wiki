@@ -10,56 +10,14 @@
 For example XAMPP - https://www.apachefriends.org/
 
 2. Clone, copy or download whole project to your website subfolder or root folder.
+XAMPP folder under Windows is c://xampp/htdocs/ , under MacOS /Applications/XAMPP/xamppfiles/htdocs
+Under Linux the web document root is commonly inside /var/www or /usr/local/httpd
 
-Under Windows and XAMPP go to c://xampp/htdocs and create a new folder there (eg myproject).
+3. Point your web browser to the localhost and follow the wizard
+For example http://localhost/ (or http://localhost/myproject/ if you put the code to the subfolder named "myproject")
 
-Then extract the zip file from GitHub into there, so that CMS index.php file with others is directly in this folder.
-For example c://xampp/htdocs/myproject/index.php
-
-2. Point your web browser to the localhost and follow the wizard
-For example http://localhost/myproject/
-
-3. Got to your website folder /admin in your browser to log in to CMS.
-There is currently no other modules installed by default.
-For example http://localhost/myproject/admin/
-
-4. Create new module folder in CMS /modules folder.
-For example c://xampp/htdocs/myproject/modules/myproject/
-
-- Create a new template file in your module
-
-For example c://xampp/htdocs/myproject/modules/myproject/templates/myfirst.tpl.php
-
-Contents: "Hello World!"
-
-- Add your new panel to module visible panels
-
-Create file c://xampp/htdocs/myproject/modules/myproject/config.json
-
-Contents:
-
-    {
-      "panels":[
-        {
-           "id":"myfirst",
-           "name":"My first panel"
-        }
-      ]
-    }
-
-- In CMS open CMS -> Settings -> Modules
-
-Select "myproject" from dropdown and click "Add"
-
-Click "Save" in upper right corner of the page.
-
-- Again in CMS open Pages -> Homepage -> Edit -> "Add page panel"
-
-- Select your new panel in "Panel type" dropdown and click "Save"
-
-- Click "Show" to enable the panel in front end (answer "Yes" that you are sure)
-
-- Now, when you open http://localhost/myproject/ , contents of your page template are there!
+4. After wizard, your website will be in your installation folder (eg http://localhost/myproject/ )
+CMS admin interface will be in admin/ subfolder (eg http://localhost/myproject/admin/ )
 
 
 ### Setup considerations:
